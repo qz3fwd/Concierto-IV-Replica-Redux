@@ -15,4 +15,4 @@ The replica Concierto sound card has had limited availability,
 with only 1 know active builder (over on Amibay) with access to Gerbers as of 2026. 
 This repository should allow anyone to order PCB's and build their own, thereby opening up avaliability.
 
-![Concierto IV Replica Sound Card Daughterboard.]([https://myoctocat.com/assets](https://github.com/qz3fwd/Concierto-IV-Replica-Redux)/Pictures/Concierto-Replica-Redux-with-MIDI_step.png)
+![Concierto IV Replica Sound Card Daughterboard.](https://github.com/qz3fwd/Concierto-IV-Replica-Redux/blob/main/Pictures/Concierto-Replica-Redux-with-MIDI_step.png)
