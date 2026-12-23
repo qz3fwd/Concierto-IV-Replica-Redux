@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "Concierto-IV_Library") (type "KiCad") (uri "${KIPRJMOD}/Concierto-IV_Library.kicad_sym") (options "") (descr ""))
+)

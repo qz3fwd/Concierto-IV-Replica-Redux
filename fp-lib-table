@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "Concierto-IV-Replica-Redux_Library") (type "KiCad") (uri "${KIPRJMOD}/Concierto-IV-Replica-Redux_Library.pretty") (options "") (descr ""))
+)
