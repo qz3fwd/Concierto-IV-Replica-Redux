@@ -16,3 +16,7 @@ with only 1 know active builder (over on Amibay) with access to Gerbers as of 20
 This repository should allow anyone to order PCB's and build their own, thereby opening up avaliability.
 
 ![Concierto IV Replica Sound Card Daughterboard.](https://github.com/qz3fwd/Concierto-IV-Replica-Redux/blob/main/Pictures/Concierto-Replica-Redux-with-MIDI_step.png)
+
+## License
+
+[![License: CC BY-SA 4.0](https://img.shields.io/badge/License-CC%20BY--SA%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-sa/4.0/)
